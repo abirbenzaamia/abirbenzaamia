@@ -5,5 +5,5 @@ I am Ph.D. candidate in Computer Science at [LIX, CNRS/Ecole polytechnique](http
 
 
 **🎓 Google Scholar:** [Google Scholar](https://scholar.google.fr/citations?user=qWnKDz8AAAAJ&hl=fr)\
-**🌐  My personal page:** [Google Scholar](https://abirbenzaamia.github.io/)
+**🌐  My personal page:** [https://abirbenzaamia.github.io/](https://abirbenzaamia.github.io/)
 
